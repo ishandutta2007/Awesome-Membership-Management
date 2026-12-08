@@ -66,6 +66,7 @@ Examples include WildApricot, Join It, MemberPress, MemberPlanet, MemberNova, Gl
 | **[Raklet](https://raklet.com)** | Membership management and community platform for associations, clubs, and nonprofits | $0/mo (Free); $49/mo Essentials (annual); $59/mo monthly | **Free forever**: 100 contacts, 1 admin, 1,250 emails/mo; 4%+$0.60 txn fee; **14-day paid plan trial** | **~$1M ARR**; Techstars seed ~$120K |
 | **[SilkStart](https://www.silkstart.com)** | Membership management and CRM built for associations and nonprofits | $241/mo (annual, up to 500 members); $252/mo monthly; setup fee applies | **15-day free trial** sandbox with setup assistance | **~$0.7M ARR** (acquired by Metasoft 2018) |
 | **[Join It](https://www.joinit.com)** | Simple membership management platform focused on integrations and ease of use | $29/mo; $26.10/mo annual + 3.0% platform txn fee | **30-day free trial**: full features, no credit card required | **~$290K revenue** (~2–10 employees) |
+| **[MemberCircle by Launch Automation](https://launchautomation.ai/custom/membership-platform/membercircle)** | Custom-branded association platform with chapters, dues, committees, and an opt-in member directory | From $297/mo billed monthly; final scope quoted | Public demo with fictional member data | Not disclosed |
 
 ---
 
